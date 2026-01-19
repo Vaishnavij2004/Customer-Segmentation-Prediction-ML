@@ -1,0 +1,83 @@
+# Customer Segment Profiles
+## Customer Segmentation & Prediction Project
+
+This document describes the customer segments created using K-Means clustering.
+Each segment is analyzed based on customer behavior, spending patterns, and
+business relevance.
+
+---
+
+## Segment 1: Premium Customers
+
+### Profile Overview
+- Customers with high spending behavior
+- Long-term association with the company
+- Low probability of churn
+
+### Key Characteristics
+- Tenure: High
+- Monthly Charges: High
+- Total Charges: Very High
+- Contract Type: One Year / Long-Term
+- Payment Method: Automatic or stable payment methods
+
+### Business Strategy
+- Offer loyalty and reward programs
+- Provide personalized premium offers
+- Priority customer support services
+
+---
+
+## Segment 2: Budget Customers
+
+### Profile Overview
+- Price-sensitive customers
+- Lower monthly spending
+- Higher likelihood of churn
+
+### Key Characteristics
+- Tenure: Low to Medium
+- Monthly Charges: Low
+- Total Charges: Low
+- Contract Type: Month-to-Month
+- Payment Method: Manual payment methods
+
+### Business Strategy
+- Introduce discount-based plans
+- Offer budget-friendly packages
+- Run promotional and retention campaigns
+
+---
+
+## Segment 3: Long-Term Loyal Customers
+
+### Profile Overview
+- Customers associated with the company for a long duration
+- Stable and consistent revenue contributors
+- High retention rate
+
+### Key Characteristics
+- Tenure: Very High
+- Monthly Charges: Medium
+- Total Charges: High
+- Contract Type: Long-Term
+- Paperless Billing: Mostly enabled
+
+### Business Strategy
+- Focus on retention-based rewards
+- Encourage referrals and word-of-mouth marketing
+- Provide exclusive renewal offers
+
+---
+
+## Summary
+
+Customer segmentation helps the business to:
+- Understand different customer behaviors
+- Design targeted marketing strategies
+- Reduce churn and improve customer retention
+- Maximize revenue and customer satisfaction
+
+---
+
+**Prepared as part of Week 11 – Advanced Machine Learning Models Capstone Project**

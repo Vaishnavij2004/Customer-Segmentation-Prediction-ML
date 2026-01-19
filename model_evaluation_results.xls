@@ -1,0 +1,4 @@
+Segment,Accuracy,Precision,Recall,F1_Score,ROC_AUC
+Budget Customers,0.96,0.8333333333333334,1.0,0.9090909090909091,1.0
+Premium Customers,1.0,1.0,1.0,1.0,1.0
+Long-Term Loyal Customers,0.9655172413793104,0.0,0.0,0.0,0.9642857142857143
